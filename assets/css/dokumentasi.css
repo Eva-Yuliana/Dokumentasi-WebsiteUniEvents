@@ -1,0 +1,260 @@
+/* ----------------------------------------------------
+   IMPORT FONT & VARIABEL WARNA
+---------------------------------------------------- */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --primary-color: #5d5dff;
+  --secondary-color: #3f0097;
+  --accent-color: #00bcd4;
+  --text-dark: #333333;
+  --text-medium: #555555;
+  --text-light: #ffffff;
+  --bg-light: linear-gradient(to right, #6a0dad, #b347ff, #ff5bbd);
+  --bg-dark: #1f2025;
+}
+
+/* ----------------------------------------------------
+   GAYA GLOBAL
+---------------------------------------------------- */
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--text-dark);
+  background: var(--bg-light);
+  font-size: 16px; /* Ukuran dasar teks */
+  line-height: 1.7;
+}
+
+/* ----------------------------------------------------
+   HERO SECTION
+---------------------------------------------------- */
+.hero-simple {
+  background: linear-gradient(135deg, var(--secondary-color) 0%, #3d14b4 100%);
+  min-height: 40vh;
+  padding: 60px 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: var(--text-light);
+}
+
+.hero-simple h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  margin-bottom: 15px;
+}
+
+.hero-simple p {
+  font-size: 1.1rem;
+  font-weight: 300;
+}
+
+.btn-hero {
+  display: inline-block;
+  padding: 12px 32px;
+  background-color: var(--accent-color);
+  color: var(--text-light);
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 188, 212, 0.4);
+  margin-top: 15px;
+}
+
+.btn-hero:hover {
+  background-color: #0097a7;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 188, 212, 0.6);
+}
+
+/* ----------------------------------------------------
+   CONTENT SECTION
+---------------------------------------------------- */
+.content-section {
+  padding: 60px 0;
+}
+
+/* CARD UTAMA DOKUMENTASI */
+.card-doc {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 35px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
+  margin-bottom: 50px !important;
+}
+
+.card-doc:hover {
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* GAMBAR DALAM CARD */
+.card-doc img.img-fluid {
+  display: block;
+  margin: 0 auto;
+  max-width: 90%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* ----------------------------------------------------
+   JUDUL DAN TEKS
+---------------------------------------------------- */
+
+/* Judul Utama Halaman */
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--secondary-color);
+  margin-bottom: 20px;
+  text-align: center;
+  border-bottom: 3px solid var(--accent-color);
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+/* Deskripsi Umum */
+.desc {
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: var(--text-medium);
+  text-align: center;
+  margin: 0 auto 30px auto;
+  max-width: 800px;
+  line-height: 1.8;
+}
+
+/* Subjudul dalam Card */
+.card-doc .card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--secondary-color);
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* ----------------------------------------------------
+   LIST DETAIL
+---------------------------------------------------- */
+.detail-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 15px;
+}
+
+.detail-list li {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  color: var(--text-dark);
+  position: relative;
+  padding-left: 20px;
+}
+
+.detail-list li::before {
+  content: "•";
+  color: var(--primary-color);
+  font-size: 1.1rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* GAMBAR PENJELASAN */
+.btn-img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.07);
+}
+
+/* ----------------------------------------------------
+   TOMBOL CUSTOM
+---------------------------------------------------- */
+.btn-custom {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.btn-custom:hover {
+  background-color: #3d3dbf;
+  transform: scale(1.03);
+}
+
+/* ----------------------------------------------------
+   FOOTER
+---------------------------------------------------- */
+footer {
+  background-color: var(--bg-dark);
+  color: #cccccc !important;
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* ----------------------------------------------------
+   MODAL ZOOM GAMBAR
+---------------------------------------------------- */
+.modal {
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.modal-content {
+  animation: zoom 0.6s;
+}
+
+#caption {
+  color: #ccc;
+  font-size: 1rem;
+  padding: 10px 0;
+}
+
+@keyframes zoom {
+  from {
+    transform: scale(0.1);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* ----------------------------------------------------
+   RESPONSIVE FONT SCALE
+---------------------------------------------------- */
+@media (max-width: 992px) {
+  .hero-simple h1 {
+    font-size: 2.2rem;
+  }
+  .section-title {
+    font-size: 1.9rem;
+  }
+  .desc {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-simple h1 {
+    font-size: 1.8rem;
+  }
+  .section-title {
+    font-size: 1.6rem;
+  }
+  .desc {
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,245 @@
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 90vh;
+  background: linear-gradient(135deg, #6a0dad, #b347ff, #ff5bbd);
+  background-size: 300% 300%;
+  animation: gradientMove 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+/* Tambahan spacing */
+.hero-content h1 {
+  margin-bottom: 1rem;
+}
+.hero-content p {
+  margin-bottom: 1.5rem;
+}
+.hero-content .btn-start {
+  margin-top: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 30px;
+  font-weight: bold;
+  background: #ffb400;
+  color: #fff;
+  border: none;
+  transition: all 0.3s ease;
+}
+.hero-content .btn-start:hover {
+  background: #e89d00;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 180, 0, 0.5);
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Progress Bar Wrapper (sticky + efek kaca) */
+.d-flex.justify-content-center.mb-5 {
+  position: sticky;
+  top: 10px; /* sesuaikan dengan tinggi navbar */
+  background: rgba(255, 255, 255, 0.85); /* semi-transparan */
+  backdrop-filter: blur(8px); /* efek kaca */
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 1000;
+  padding: 12px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Progress Bar */
+.progressbar {
+  counter-reset: step;
+  display: flex;
+  justify-content: space-between;
+  padding: 0;
+  list-style: none;
+  margin: 0 auto 20px;
+  width: 80%;
+  max-width: 800px;
+}
+.progressbar li {
+  position: relative;
+  flex: 1;
+  text-align: center;
+  font-weight: 500;
+  font-size: 0.85rem;
+  color: #aaa;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.progressbar li:before {
+  counter-increment: step;
+  content: counter(step);
+  width: 50px;
+  height: 50px;
+  border: 3px solid #6a11cb;
+  display: block;
+  text-align: center;
+  margin: 0 auto 12px;
+  line-height: 45px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #6a11cb;
+  font-weight: 600;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+}
+.progressbar li.active {
+  color: #6a11cb;
+}
+.progressbar li.active:before {
+  background: linear-gradient(135deg, #6a11cb, #ff4ecd);
+  color: #fff;
+  transform: scale(1.1);
+  border: none;
+}
+.progressbar li:hover:before {
+  border-color: #bc01a0;
+  transform: scale(1.15);
+}
+.progressbar li:after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  background: #ddd;
+  top: 15px;
+  left: -50%;
+  z-index: -1;
+  transition: all 0.3s ease;
+}
+.progressbar li.active ~ li:after {
+  background: #ddd !important;
+}
+.progressbar li.active:after {
+  background: linear-gradient(135deg, #6a11cb, #ff4ecd);
+}
+.progressbar li:first-child:after {
+  content: none;
+}
+
+/* Step Card */
+.step-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  border-left: 5px solid #b347ff;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.step-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.2);
+}
+.step-card h4 {
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: #6a11cb;
+  margin-bottom: 15px;
+}
+.step-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+.step-card ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+.step-card ul li {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+/* Step Content Animation */
+.step-pane {
+  display: none;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.step-pane.active {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Floating Image */
+.animate-img {
+  animation: float 6s ease-in-out infinite;
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* Colors */
+.text-purple {
+  color: #6a0dad;
+}
+.text-pink {
+  color: #ff5bbd;
+}
+.text-violet {
+  color: #b347ff;
+}
+.btn-purple {
+  background: #6a0dad;
+  color: #fff;
+  border-radius: 25px;
+  padding: 10px 25px;
+  transition: all 0.3s ease;
+}
+.btn-purple:hover {
+  background: #b347ff;
+}
+.btn-outline-purple {
+  border: 2px solid #6a0dad;
+  color: #6a0dad;
+  border-radius: 25px;
+  padding: 10px 25px;
+  transition: all 0.3s ease;
+}
+.btn-outline-purple:hover {
+  background: #6a0dad;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(135deg, #6a0dad, #b347ff);
+}

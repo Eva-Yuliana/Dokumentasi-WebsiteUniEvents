@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="assets/css/dokumentasi.css" />
+  </head>
+
+  <body>
+    <section class="content-section py-5">
+      <div class="container">
+        <div class="card-doc mb-5">
+          <div class="text-center">
+            <img src="assets/img/about.png" alt="Tangkapan layar Halaman Beranda Uni Events" class="img-fluid img-full-center" />
+          </div>
+
+          <div class="text-center mt-3">
+            <h3 class="section-title">Halaman 'About'</h3>
+            <p class="desc px-md-5">
+              Halaman <b>About</b> berfungsi sebagai pusat informasi mengenai seluruh acara yang tersedia di platform Uni Events. Pengguna dapat menemukan berbagai kegiatan dari universitas mitra, membaca deskripsi acara, serta menjelajahi
+              layanan yang ditawarkan oleh platform. Halaman ini juga menampilkan kontributor universitas dan testimoni pengguna untuk meningkatkan kepercayaan serta minat bergabung.
+            </p>
+          </div>
+
+          <div class="row mt-4 justify-content-center">
+            <div class="col-md-8 mb-4">
+              <div class="card card-detail p-3 card-body-h100">
+                <div class="card-body">
+                  <h5 class="card-title text-center">Fungsi-Fungsi Utama</h5>
+                  <ul class="detail-list">
+                    <li><b>Header & Navbar:</b> Menyediakan menu navigasi utama seperti <b>Events</b>, <b>About</b>, <b>Blog</b>, dan <b>Contact</b> agar pengguna mudah berpindah antar halaman.</li>
+                    <li><b>Hero Section (Judul Halaman):</b> Menampilkan judul besar <b>About Us</b> dengan latar belakang gradasi dan suasana meriah untuk menarik perhatian pengguna.</li>
+                    <li><b>What We Offer:</b> Menjelaskan berbagai fitur utama Uni Events seperti <b>Free Events</b>, <b>Event Booking</b>, <b>Event Profil</b>, dan <b>Explore & Discover</b>.</li>
+                    <li><b>Our Contributors:</b> Menampilkan logo universitas mitra seperti Universitas Gadjah Mada, Politeknik Negeri Jember, Universitas Indonesia, ITS, dan Universitas Brawijaya.</li>
+                    <li><b>Join Us Section:</b> Mengajak pengunjung untuk bergabung dan menampilkan testimoni dari pengguna lain sebagai bentuk umpan balik positif.</li>
+                    <li><b>Footer:</b> Berisi informasi tentang Uni Events, tautan cepat ke halaman lain, serta form berlangganan newsletter untuk mendapatkan informasi terbaru.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-doc mb-5">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <img src="assets/img/about1.png" alt="Halaman Detail Event" class="img-fluid rounded shadow-sm" />
+            </div>
+            <div class="col-md-6">
+              <div class="button-explanation mt-3">
+                <ul class="detail-list small">
+                  <li>
+                    <div class="item-line">
+                      <b>Tombol “Contact for Join”:</b>
+                      <img src="assets/img/button/contact2.png" class="btn-inline" alt="Tombol Contact for Join" />
+                    </div>
+                    <p>Tombol ini digunakan untuk <b>menghubungi pihak UniEvents</b> apabila pengguna tertarik untuk bergabung sebagai <b>kontributor, mitra, atau penyelenggara event</b>.</p>
+                  </li>
+                  <!-- Tombol Subscribe Now -->
+                  <li>
+                    <div class="item-line">
+                      <b>Tombol “Subscribe Now”:</b>
+                      <img src="assets/img/button/subscribe2.png" class="btn-inline" alt="Tombol Subscribe Now" />
+                    </div>
+                    <p>Digunakan untuk <b>mendaftarkan email pengguna</b> agar mendapat pemberitahuan terbaru tentang event dan konser dari UniEvents.</p>
+                  </li>
+
+                  <!-- Tombol Media Sosial -->
+                  <li>
+                    <div class="item-line">
+                      <b>Tombol Media Sosial (Facebook, Twitter, LinkedIn):</b>
+                      <img src="assets/img/button/social.png" class="btn-inline" alt="Tombol Media Sosial" />
+                    </div>
+                    <p>Berfungsi untuk <b>mengarahkan pengguna ke akun media sosial resmi UniEvents</b> agar dapat mengikuti update terbaru secara online.</p>
+                  </li>
+                </ul>
+              </div>
+
+              <button class="btn-custom mt-3 lihat-btn" data-target="assets/img/about1.png" data-caption="Tampilan Halaman Daftar Event">Lihat Halaman</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal Zoom Gambar -->
+    <div id="imgModal" class="modal" onclick="closeModal()">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="modalImg" />
+      <div id="caption"></div>
+    </div>
+
+    <!-- Script -->
+    <script>
+      const modal = document.getElementById("imgModal");
+      const modalImg = document.getElementById("modalImg");
+      const captionText = document.getElementById("caption");
+
+      document.querySelectorAll(".lihat-btn").forEach((btn) => {
+        btn.addEventListener("click", function () {
+          const imgSrc = this.getAttribute("data-target");
+          const caption = this.getAttribute("data-caption");
+          modal.style.display = "block";
+          modalImg.src = imgSrc;
+          captionText.innerHTML = caption;
+        });
+      });
+
+      function closeModal() {
+        modal.style.display = "none";
+      }
+    </script>
+  </body>
+</html>

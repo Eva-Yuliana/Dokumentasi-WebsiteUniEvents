@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panduan Penggunaan Website Event</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
+    <link href="assets/css/event-guide.css" rel="stylesheet" />
+
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: #f5f2fa;
+        color: #333;
+      }
+
+      /* Hero Section */
+      .hero {
+        background: linear-gradient(135deg, #6a0dad, #b347ff);
+        min-height: 60vh;
+        color: #fff;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+
+      .hero .btn-start {
+        margin-top: 1.5rem;
+        padding: 0.75rem 2rem;
+        font-size: 1.2rem;
+        border-radius: 50px;
+        background: #fff;
+        color: #6a0dad;
+        font-weight: 600;
+        transition: all 0.3s ease;
+      }
+
+      .hero .btn-start:hover {
+        background: #f0e6ff;
+        transform: translateY(-3px);
+      }
+
+      /* Progress Bar */
+      .progressbar {
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        padding: 0;
+        position: relative;
+      }
+
+      .progressbar li {
+        position: relative;
+        width: 33%;
+        text-align: center;
+        color: #999;
+        font-weight: 500;
+      }
+
+      .progressbar li.active {
+        color: #6a0dad;
+        font-weight: 600;
+      }
+
+      /* CARD STEPS */
+      .step-card {
+        background: linear-gradient(180deg, #ffffffc9, #f3e9ff);
+        border-left: 5px solid #8a2be2;
+        border-radius: 15px;
+        color: #222;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .step-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(138, 43, 226, 0.2);
+      }
+
+      .step-card h4 {
+        color: #6a0dad;
+        font-weight: 700;
+      }
+
+      .step-card ul li {
+        margin-bottom: 0.5rem;
+      }
+
+      /* Aksen Sekunder */
+      .accent-box {
+        background: rgba(255, 255, 255, 0.8);
+        border-left: 4px solid #b347ff;
+        padding: 0.75rem 1rem;
+        border-radius: 10px;
+        margin-top: 0.8rem;
+      }
+
+      /* Animasi Gambar */
+      .animate-img {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .animate-img:hover {
+        transform: scale(1.03);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Responsif */
+      @media (max-width: 768px) {
+        .step-card {
+          margin-top: 2rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <section class="hero text-center text-white d-flex align-items-center justify-content-center">
+      <div class="overlay"></div>
+      <div class="hero-content" data-aos="zoom-in">
+        <h1 class="fw-bold">Panduan Penggunaan Website Pemesanan Event</h1>
+        <p class="lead">Ikuti langkah-langkah berikut untuk melakukan pemesanan event</p>
+        <a href="#steps" class="btn-start" id="btn-start">Mulai Panduan</a>
+      </div>
+    </section>
+
+    <section id="steps" class="py-5">
+      <div class="container">
+        <div class="section-title text-center mb-5">
+          <h2 class="fw-bold">Langkah-langkah Pemesanan</h2>
+          <p class="text-muted">Panduan visual lengkap agar lebih mudah diikuti</p>
+        </div>
+
+        <div class="d-flex justify-content-center mb-5">
+          <ul class="progressbar">
+            <li class="active" data-step="1">Pilih Event</li>
+            <li data-step="2">Lihat Detail & Pesan</li>
+            <li data-step="3">Isi Formulir Data</li>
+          </ul>
+        </div>
+
+        <div id="step-1" class="row align-items-center step-row fade-in mb-5">
+          <div class="col-md-6">
+            <div class="card step-card shadow-lg p-4 border-0">
+              <h4><i class="bi bi-search text-purple"></i> Langkah 1: Masuk Halaman Event & Pilih Event</h4>
+              <p>Akses halaman <b>All Events</b> dan cari acara yang Anda minati.</p>
+              <ul>
+                <li>Dari navigasi utama, klik <b>Events</b> untuk melihat semua daftar acara.</li>
+                <li>Gunakan <b>search bar</b> atau <b>filter</b> (jika tersedia) untuk menemukan event yang spesifik.</li>
+                <li>Setiap kartu event menampilkan gambar, nama acara, dan tanggal pelaksanaan.</li>
+                <li>Klik gambar atau judul event yang ingin Anda ikuti untuk melihat detail lebih lanjut.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 text-center">
+            <img src="assets/img/events.png" class="img-fluid rounded shadow-lg animate-img" alt="Tampilan Halaman All Events" />
+          </div>
+        </div>
+
+        <div id="step-2" class="row align-items-center step-row fade-in flex-row-reverse mb-5">
+          <div class="col-md-6">
+            <div class="card step-card shadow-lg p-4 border-0">
+              <h4><i class="bi bi-ticket-fill text-pink"></i> Langkah 2: Masuk Detail & Book Event</h4>
+              <p>Setelah memastikan detail acara, lanjutkan ke proses pemesanan.</p>
+              <ul>
+                <li>Halaman ini menampilkan <b>gambar utama</b>, <b>deskripsi singkat</b>, <b>lokasi</b>, dan <b>tanggal pelaksanaan</b>.</li>
+                <li>Klik tombol <button class="btn btn-sm btn-outline-secondary">Learn More</button> untuk melihat <b>More Details</b> (deskripsi, agenda, dll.).</li>
+                <li>Untuk memesan, klik tombol utama <b>Book Event</b> (atau <b>Beli Tiket</b>).</li>
+                <li>Tindakan ini akan membawa Anda ke halaman formulir pemesanan.</li>
+                <li>Anda juga dapat melihat <b>event populer lainnya</b> di bagian bawah halaman.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 text-center">
+            <img src="assets/img/Detail Event.png" class="img-fluid rounded shadow-lg animate-img" alt="Tampilan Halaman Detail Event" />
+          </div>
+        </div>
+
+        <div id="step-3" class="row align-items-center step-row fade-in mb-5">
+          <div class="col-md-6">
+            <div class="card step-card shadow-lg p-4 border-0">
+              <h4><i class="bi bi-person-vcard text-info"></i> Langkah 3: Isi Formulir Data Pemesanan</h4>
+              <p>Lengkapi data diri dan kebutuhan tiket Anda di formulir ini.</p>
+              <ul>
+                <li>Masukkan <b>Nama Lengkap</b> dan pilih <b>Jenis Kelamin</b>.</li>
+                <li>Isi <b>Nomor Telepon</b> aktif dan <b>Email Pengguna</b> agar tiket dapat dikirimkan dengan benar.</li>
+                <li>Tentukan <b>Jumlah Tiket</b> yang ingin Anda pesan.</li>
+                <li>
+                  Klik <button class="btn btn-success btn-sm"><i class="bi bi-send"></i> Kirim</button> untuk memproses pemesanan dan melanjutkan ke langkah berikutnya (biasanya pembayaran).
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 text-center">
+            <img src="assets/img/Book Event.png" class="img-fluid rounded shadow-lg animate-img" alt="Formulir pengisian data pemesanan" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const OFFSET = 80; // jarak dari atas
+
+      // Scroll tombol "Mulai Panduan" dengan offset
+      const btnStart = document.getElementById("btn-start");
+      btnStart.addEventListener("click", function (e) {
+        e.preventDefault();
+        const stepsSection = document.getElementById("steps");
+        const topPos = stepsSection.getBoundingClientRect().top + window.pageYOffset - OFFSET;
+        window.scrollTo({ top: topPos, behavior: "smooth" });
+      });
+
+      // Klik progress bar manual
+      const steps = document.querySelectorAll(".progressbar li");
+      steps.forEach((step) => {
+        step.addEventListener("click", () => {
+          steps.forEach((s) => s.classList.remove("active"));
+          step.classList.add("active");
+          const stepId = step.getAttribute("data-step");
+          const targetStep = document.getElementById(`step-${stepId}`);
+          const topPos = targetStep.getBoundingClientRect().top + window.pageYOffset - OFFSET;
+          window.scrollTo({ top: topPos, behavior: "smooth" });
+        });
+      });
+
+      // === Auto update progress bar saat scroll ===
+      const stepRows = document.querySelectorAll(".step-row");
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.id.split("-")[1]; // ambil nomor step
+              steps.forEach((s) => s.classList.remove("active"));
+              const activeStep = document.querySelector(`.progressbar li[data-step="${id}"]`);
+              if (activeStep) activeStep.classList.add("active");
+            }
+          });
+        },
+        {
+          root: null,
+          rootMargin: "0px 0px -60% 0px", // aktif saat bagian atas step lewat tengah layar
+          threshold: 0.3, // minimal 30% terlihat
+        }
+      );
+
+      stepRows.forEach((row) => observer.observe(row));
+    </script>
+  </body>
+</html>
