@@ -74,6 +74,13 @@
                 <li><a href="login.html">Login</a></li>
                 <li><a href="forgotpassword.html">Forgot Password</a></li>
                 <li><a href="dashboard.html">Dashboard</a></li>
+                <li class="dropdown">
+                  <a href="kelola event.html"><span>Kelola Event</span> <i class="bi bi-chevron-right toggle-dropdown"></i></a>
+                  <ul>
+                    <li><a href="tambahevent.html">Tambah Event</a></li>
+                  </ul>
+                </li>
+
                 <li><a href="eventbooked.html">Event Booked</a></li>
               </ul>
             </li>
@@ -93,7 +100,6 @@
               <p>Platform pemesanan dan pengelolaan event</p>
               <div class="d-flex gap-3">
                 <a href="step.html" class="btn-outline-glow">Lihat Panduan</a>
-                <a href="assets/img/steps/contoh.mp4" target="_blank" class="btn-outline-glow btn-outline-secondary-glow"> Lihat Demo </a>
               </div>
             </div>
             <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-out" data-aos-delay="200">
@@ -167,9 +173,9 @@
                       <ul style="list-style-type: decimal; padding-left: 20px; margin-bottom: 0">
                         <li>Pilih acara yang ingin diikuti dari menu <b>Events</b>.</li>
                         <li>Klik tombol <b>Detail Event</b> atau <b>Learn More</b> untuk melihat informasi acara.</li>
-                        <li>Isi formulir pemesanan dengan data lengkap: <b>Nama</b>, <b>Jenis Kelamin</b>, <b>Nomor Telepon</b>, <b>Email</b>, dan <b>Jumlah Tiket</b>.</li>
+                        <li>Isi formulir pemesanan dengan data lengkap: <b>Nama</b>, <b>Nomor identitas</b>, <b>Jenis Kelamin</b>, <b>Tanggal Lahir</b>, <b>Nomor Telepon</b>, dan <b>Email</b>.</li>
                         <li>Tekan tombol <b>Kirim</b> untuk mengirimkan data pemesanan.</li>
-                        <li>Tunggu konfirmasi dari admin melalui email atau WhatsApp.</li>
+                        <li>Tunggu hingga muncul <b>popup pembayaran</b> untuk melakukan transaksi.</li>
                       </ul>
                     </div>
                   </div>
@@ -179,9 +185,12 @@
 
                 <!-- FAQ 3 -->
                 <div class="faq-item">
-                  <h3><span>03</span> Apakah saya bisa membatalkan pesanan tiket?</h3>
+                  <h3><span>03</span> Bagaimana cara melakukan transaksi saat memesan event?</h3>
                   <div class="faq-content">
-                    <p>Ya, pembatalan tiket dapat dilakukan dengan menghubungi admin melalui kontak yang tertera pada halaman event. Pastikan pembatalan dilakukan sebelum batas waktu yang ditentukan oleh penyelenggara acara.</p>
+                    <p>
+                      Setelah mengirim formulir, sistem akan menampilkan popup pembayaran. Pilih metode pembayaran yang kamu inginkan, seperti <b>GoPay</b>, <b>Virtual Account</b>, atau <b>Kartu Kredit/Debit</b>. Jika kamu memilih
+                      pembayaran menggunakan <b>Kartu Kredit/Debit</b>, masukkan nomor kartu, tanggal kedaluwarsa, dan kode CVV. Setelah itu klik <b>Pay Now</b> untuk menyelesaikan transaksi.
+                    </p>
                   </div>
                   <i class="faq-toggle bi bi-chevron-right"></i>
                 </div>
@@ -232,8 +241,8 @@
             <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="300">
               <div class="service-item position-relative text-center">
                 <div class="icon"><i class="bi bi-bell icon"></i></div>
-                <h4><a href="#" class="stretched-link">Notifikasi & Pengingat</a></h4>
-                <p>Pengguna akan mendapat pengingat otomatis terkait jadwal dan informasi acara.</p>
+                <h4><a href="#" class="stretched-link">Formulir Praktis</a></h4>
+                <p>Pengguna dapat memesan tiket melalui formulir sederhana tanpa login, sehingga proses menjadi cepat dan praktis.</p>
               </div>
             </div>
             <!-- End Service Item -->
@@ -241,9 +250,9 @@
             <!-- Fitur 4 -->
             <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="400">
               <div class="service-item position-relative text-center">
-                <div class="icon"><i class="bi bi-display icon"></i></div>
-                <h4><a href="#" class="stretched-link">Tampilan Modern & Responsif</a></h4>
-                <p>Dirancang dengan antarmuka sederhana, modern, dan mudah dipahami, sehingga pengguna dapat mengakses informasi acara dengan nyaman di berbagai perangkat.</p>
+                <div class="icon"><i class="bi bi-credit-card icon"></i></div>
+                <h4><a href="#" class="stretched-link">Pembayaran Terintegrasi</a></h4>
+                <p>Sistem mendukung berbagai metode pembayaran yang aman dan cepat.</p>
               </div>
             </div>
             <!-- End Service Item -->
